@@ -30,7 +30,7 @@
                 &kp LCTRL   &kp Z    &kp X     &kp C       &kp V     &kp B             &kp N    &kp M        &kp COMMA   &kp PERIOD &kp SLASH  &kp LC(RIGHT)   
                                      &kp LC(LG(LEFT))   &mo 2                                                &mo 2       &kp RC(RG(RIGHT))  
                                                &kp RET     &kp ESC                              &kp SPACE    &kp RSHIFT  
-                                                           &kp DEL   &mo 1          &kp BSPC    &kp LC(X)
+                                                           &kp DEL   &mo 1          &kp BSPC    &kp RCTRL
                                                            &kp LALT  &mo 3          &kp LGUI    &none
             >;
         };
